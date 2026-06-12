@@ -44,7 +44,7 @@ A powerful Python script that extracts detailed player information from any Free
 
 ```bash
 # Clone the repository
-git clone https://github.com/ibr4himkh4lil/Free-Fire-UID-to-INFO.git
+git clone https://github.com/Ibrahim404-cyber/Free-Fire-UID-to-INFO.git
 
 # Navigate to directory
 cd Free-Fire-UID-to-INFO
@@ -115,7 +115,7 @@ MIT License - Free for personal and educational use.
 
 👨‍💻 Author
 
-ibr4himkh4lil
+Ibrahim404-cyber
 
 ---
 
@@ -156,7 +156,7 @@ echo "Python script to extract Free Fire player details from UID. Supports 12+ r
 git commit -m "Initial commit: FF UID checker script and README"
 
 # 5. Add remote origin (replace with your repo URL)
-git remote add origin https://github.com/ibr4himkh4lil/Free-Fire-UID-to-INFO.git
+git remote add origin https://github.com/Ibrahim404-cyber/Free-Fire-UID-to-INFO.git
 
 # 6. Push to GitHub
 git branch -M main
